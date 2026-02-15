@@ -1,0 +1,8 @@
+body { font-family: Arial; background: #f4f4f4; padding: 20px; }
+.container { max-width: 800px; margin: auto; background: white; padding: 20px; border-radius: 5px; }
+input, select, button { width: 100%; padding: 10px; margin: 5px 0; }
+button { background: #007bff; color: white; border: none; cursor: pointer; }
+button:hover { background: #0056b3; }
+#message, #uploadStatus { color: red; }
+ul { list-style: none; padding: 0; }
+li { padding: 5px; border-bottom: 1px solid #ccc; }
